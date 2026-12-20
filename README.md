@@ -15,6 +15,26 @@ Built with Python, CustomTkinter, SymPy, and Matplotlib.
 - Estimated order of convergence (close to 2 for simple roots)
 - Clear messages when the method fails: zero derivative, divergence, or too many iterations
 
+
+## Screenshots
+
+### Function plot with tangent steps
+![Plot](figures/plot.png)
+Solving `x**3 - 2*x - 5` with initial guess `3`.
+
+### Iteration table
+![Table](figures/table.png)
+
+### Error per iteration
+![Error](figures/error.png)
+Quadratic convergence: the error drops very fast on the logarithmic axis.
+
+### When the method fails
+![Failure](figures/failure.png)
+Solving `x**3 - 2*x + 2` with initial guess `0`: the iterations bounce between 0 and 1 forever.
+
+
+
 ## How it works
 
 Starting from an initial guess x0, each step computes:
